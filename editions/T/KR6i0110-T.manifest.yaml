@@ -1,0 +1,214 @@
+canonical_identifier: bkk:krp/KR6i0110/T/v1
+canonical_location: https://kanripo.org/bkk/KR6i0110/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 持人菩薩經
+  identifiers:
+    krp: KR6i0110
+    cbeta: T14n0481
+    cbeta_old_id: T14n0481
+    authorityid: CA0000481
+    json_key: T0481
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T14/T14n0481.xml
+    old_id: T14n0481
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6i0110_000-T.yaml, hash: 'sha256:67719cee923aac51987d13cacbaf2122f69f01681db5684e2b3aeb0193fd06ba'}
+  - {seq: 1, filename: KR6i0110_001-T.yaml, hash: 'sha256:2156c7929015f8cdc0b42c83318924d8410b09248c6c09ef8e8c1f492ed18a8c'}
+  - {seq: 2, filename: KR6i0110_002-T.yaml, hash: 'sha256:628cfee1f879f6365363972621bdf32b28778f7a55537794c94bec5a123153a7'}
+  - {seq: 3, filename: KR6i0110_003-T.yaml, hash: 'sha256:a09750f73d5ce98734388abda2178045e2489bd1b1aced5139b18d8793ec6024'}
+  - {seq: 4, filename: KR6i0110_004-T.yaml, hash: 'sha256:d6e08debee311965699d81ed08e3b89be048f35a17914c73bce44de6e052f87c'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6i0110_000-T.markers.yaml, hash: 'sha256:93b9264586fed3c76c5f1c38137b6a05ead2e9f36c8f0dde5a50a01f20a417de'}
+  - {seq: 1, role: markers, filename: assets/KR6i0110_001-T.markers.yaml, hash: 'sha256:86f057532f21958017376b5b9899e711f326f9234fbb9dedbefccbd5f7993e90'}
+  - {seq: 2, role: markers, filename: assets/KR6i0110_002-T.markers.yaml, hash: 'sha256:e165fa32bb8b9b0675a89a7e09eebd9a209abf57453f5daa8f1d19585b3b381b'}
+  - {seq: 3, role: markers, filename: assets/KR6i0110_003-T.markers.yaml, hash: 'sha256:a2f4f19be469e500cfdbe7a7ba3e921f88ab0c03fe5ff927bbe5604a6724daf5'}
+  - {seq: 4, role: markers, filename: assets/KR6i0110_004-T.markers.yaml, hash: 'sha256:1eac7395f4d1f1f3836566bc892b7d38f19c56fa631b04f26fc74942b2c70225'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6i0110_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 6279
+  label: 持人菩薩經卷第一
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6i0110_T_001-mulu-1
+    span:
+    - body
+    - 10
+    - 10
+  label: 1 四事品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6i0110_T_001-mulu-2
+    span:
+    - body
+    - 2851
+    - 2851
+  label: 2 妙慧超王佛品
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6i0110_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 6277
+  label: 持人菩薩經卷第二
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6i0110_T_002-mulu-1
+    span:
+    - body
+    - 10
+    - 10
+  label: 4 持施王品
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6i0110_T_002-mulu-2
+    span:
+    - body
+    - 1279
+    - 1279
+  label: 5 十八種品
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6i0110_T_002-mulu-3
+    span:
+    - body
+    - 3076
+    - 3076
+  label: 6 曉三界品
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6i0110_T_002-mulu-4
+    span:
+    - body
+    - 4102
+    - 4102
+  label: 7 諸入品
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6i0110_T_002-mulu-5
+    span:
+    - body
+    - 4936
+    - 4936
+  label: 8 十二緣品
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6i0110_T_003-juan-start
+    span:
+    - body
+    - 0
+    - 5263
+  label: 持人菩薩經卷第三
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6i0110_T_003-mulu-1
+    span:
+    - body
+    - 10
+    - 10
+  label: 9 三十七品
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6i0110_T_004-juan-start
+    span:
+    - body
+    - 0
+    - 6097
+  label: 持人菩薩經卷第四
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6i0110_T_004-mulu-1
+    span:
+    - body
+    - 10
+    - 10
+  label: 10 世俗度世品
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6i0110_T_004-mulu-2
+    span:
+    - body
+    - 837
+    - 837
+  label: 11 有為無為品
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6i0110_T_004-mulu-3
+    span:
+    - body
+    - 1731
+    - 1731
+  label: 12 寶光菩薩品
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6i0110_T_004-mulu-4
+    span:
+    - body
+    - 3060
+    - 3060
+  label: 13 往古品
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6i0110_T_004-mulu-5
+    span:
+    - body
+    - 3784
+    - 3784
+  label: 14 颰陀和五百人品
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6i0110_T_004-mulu-6
+    span:
+    - body
+    - 5280
+    - 5280
+  label: 15 囑累品
+  type: mulu
+  level: 1
+hash: sha256:5834fbf0faf6a763f72ccbce6ad0253ef3fb098a29258e396bb9a19ea3a88a67

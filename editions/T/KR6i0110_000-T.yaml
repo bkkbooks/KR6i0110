@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6i0110/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 持人菩薩經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T14/T14n0481.xml
+    old_id: T14n0481
+hash: sha256:67719cee923aac51987d13cacbaf2122f69f01681db5684e2b3aeb0193fd06ba
